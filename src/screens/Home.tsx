@@ -43,7 +43,7 @@ export function Home({ session, onForget }: { session: Session | null; onForget:
           </button>
         )}
       </div>
-      <p className="muted small center home-foot">Juego de cartas para 2 a 12 jugadores. Sin registros.</p>
+      <p className="muted small center home-foot">Juego de cartas. Recomendado a partir de 3 jugadores (se puede con 2). Sin registros.</p>
     </div>
   );
 }

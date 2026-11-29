@@ -1,6 +1,6 @@
 # ¡Racha!
 
-Juego de cartas original de arriesgar o plantarse, para 2 a 12 jugadores, cada uno con su móvil.
+Juego de cartas original de arriesgar o plantarse, a partir de 2 jugadores (recomendado 3 o más), sin límite, cada uno con su móvil.
 
 **URL pública:** https://davsan96-a11y.github.io/racha/
 
